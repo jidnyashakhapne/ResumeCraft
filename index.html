@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js"></script>
+
+    <!-- DOCX library -->
+    <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">Resume<span>Craft.</span></div>
+
+    <div class="nav-actions">
+        <button id="resetBtn" class="reset-btn">Reset</button>
+        <button id="pdfBtn" class="download-btn">Download PDF</button>
+        <button id="docxBtn" class="download-btn">Download DOCX</button>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <p class="tagline">BUILD YOUR FUTURE</p>
+        <h1>Create Your Professional Resume</h1>
+        <p>Enter your information and watch your resume come to life.</p>
+    </div>
+
+    <div class="main-layout">
+
+        <!-- LEFT SIDE: INPUT FORM -->
+
+        <section class="form-container">
+
+            <h2>Personal Information</h2>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+            </div>
+
+            <div class="input-group">
+                <label>Professional Title</label>
+                <input type="text" id="title" placeholder="e.g. Data Analyst">
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 9876543210">
+            </div>
+
+            <div class="input-group">
+                <label>Location</label>
+                <input type="text" id="location" placeholder="City, State">
+            </div>
+
+            <div class="input-group">
+                <label>LinkedIn</label>
+                <input type="text" id="linkedin" placeholder="LinkedIn profile URL">
+            </div>
+
+            <div class="input-group">
+                <label>GitHub / Portfolio</label>
+                <input type="text" id="github" placeholder="Portfolio or GitHub URL">
+            </div>
+
+            <hr>
+
+            <h2>Professional Summary</h2>
+
+            <div class="input-group">
+                <label>About Me</label>
+                <textarea id="summary" placeholder="Write a short professional summary..."></textarea>
+            </div>
+
+            <hr>
+
+            <h2>Education</h2>
+
+            <div id="educationFields"></div>
+
+            <button type="button" class="add-btn" id="addEducation">
+                + Add Education
+            </button>
+
+            <hr>
+
+            <h2>Work Experience</h2>
+
+            <div id="experienceFields"></div>
+
+            <button type="button" class="add-btn" id="addExperience">
+                + Add Experience
+            </button>
+
+            <hr>
+
+            <h2>Projects</h2>
+
+            <div id="projectFields"></div>
+
+            <button type="button" class="add-btn" id="addProject">
+                + Add Project
+            </button>
+
+            <hr>
+
+            <h2>Technical Skills</h2>
+
+            <div class="input-group">
+                <label>Skills</label>
+                <textarea id="skills" placeholder="Python, SQL, Excel, JavaScript..."></textarea>
+                <small>Separate skills using commas.</small>
+            </div>
+
+            <hr>
+
+            <h2>Certifications</h2>
+
+            <div class="input-group">
+                <label>Certifications</label>
+                <textarea id="certifications" placeholder="Enter each certification on a new line"></textarea>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE: RESUME PREVIEW -->
+
+        <section class="preview-container">
+
+            <div class="preview-heading">
+                <h2>Live Resume Preview</h2>
+                <span>● Live</span>
+            </div>
+
+            <article id="resume" class="resume">
+
+                <div class="resume-header">
+
+                    <h1 id="previewName">YOUR NAME</h1>
+
+                    <h3 id="previewTitle">Professional Title</h3>
+
+                    <div class="contact-details">
+                        <span id="previewEmail">Email address</span>
+                        <span id="previewPhone">Phone number</span>
+                        <span id="previewLocation">Location</span>
+                    </div>
+
+                    <div class="contact-details links">
+                        <span id="previewLinkedin"></span>
+                        <span id="previewGithub"></span>
+                    </div>
+
+                </div>
+
+                <div class="resume-section">
+                    <h3>PROFESSIONAL SUMMARY</h3>
+                    <p id="previewSummary">
+                        Your professional summary will appear here.
+                    </p>
+                </div>
+
+                <div class="resume-section">
+                    <h3>EDUCATION</h3>
+                    <div id="previewEducation"></div>
+                </div>
+
+                <div class="resume-section">
+                    <h3>WORK EXPERIENCE</h3>
+                    <div id="previewExperience"></div>
+                </div>
+
+                <div class="resume-section">
+                    <h3>PROJECTS</h3>
+                    <div id="previewProjects"></div>
+                </div>
+
+                <div class="resume-section">
+                    <h3>TECHNICAL SKILLS</h3>
+                    <div id="previewSkills"></div>
+                </div>
+
+                <div class="resume-section">
+                    <h3>CERTIFICATIONS</h3>
+                    <ul id="previewCertifications"></ul>
+                </div>
+
+            </article>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

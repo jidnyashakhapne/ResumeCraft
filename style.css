@@ -1,0 +1,405 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f7;
+    color: #263238;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e9ed;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #173b3a;
+}
+
+.logo span {
+    color: #159b85;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 16px;
+    font-weight: bold;
+}
+
+.reset-btn {
+    background: #edf0f2;
+    color: #445;
+}
+
+.download-btn {
+    background: #176b67;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #10514e;
+}
+
+/* MAIN HEADING */
+
+.container {
+    padding: 35px 5%;
+}
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.tagline {
+    color: #159b85;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.heading h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #1e3038;
+}
+
+.heading p:last-child {
+    color: #77838a;
+    font-size: 14px;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* LEFT FORM */
+
+.form-container,
+.preview-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    min-width: 0;
+}
+
+.form-container h2 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: #176b67;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.input-group input,
+.input-group textarea {
+    padding: 12px;
+    border: 1px solid #dce2e5;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    width: 100%;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #159b85;
+    box-shadow: 0 0 0 3px rgba(21,155,133,0.1);
+}
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+.input-group small {
+    color: #879298;
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e9edef;
+    margin: 23px 0;
+}
+
+.add-btn {
+    width: 100%;
+    background: #edf6f4;
+    color: #176b67;
+    border: 1px dashed #8ebbb3;
+    margin-bottom: 5px;
+}
+
+.add-btn:hover {
+    background: #dff0eb;
+}
+
+/* DYNAMIC FORM CARDS */
+
+.entry-card {
+    border: 1px solid #e2e8e8;
+    padding: 13px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    background: #fbfcfc;
+}
+
+.entry-card h4 {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.entry-card .input-group {
+    margin-bottom: 10px;
+}
+
+.remove-btn {
+    background: #fff0f0;
+    color: #b94e4e;
+    padding: 7px 10px;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+/* RIGHT PREVIEW */
+
+.preview-container {
+    background: #edf0f1;
+    padding: 20px;
+}
+
+.preview-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    align-items: center;
+}
+
+.preview-heading h2 {
+    font-size: 17px;
+}
+
+.preview-heading span {
+    color: #159b85;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* RESUME PAPER */
+
+.resume {
+    background: white;
+    max-width: 800px;
+    min-height: 1050px;
+    margin: auto;
+    padding: 48px 45px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    color: #27343a;
+}
+
+.resume-header {
+    border-bottom: 3px solid #176b67;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.resume-header h1 {
+    font-size: 29px;
+    color: #173b3a;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.resume-header h3 {
+    font-size: 15px;
+    color: #159b85;
+    margin-bottom: 13px;
+}
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+    font-size: 11px;
+    color: #68767d;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.links {
+    color: #176b67;
+}
+
+.resume-section {
+    margin-bottom: 23px;
+    break-inside: avoid;
+}
+
+.resume-section h3 {
+    color: #176b67;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #dce5e3;
+    padding-bottom: 7px;
+    margin-bottom: 12px;
+}
+
+.resume-section p {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #56636a;
+    white-space: pre-wrap;
+}
+
+.resume-item {
+    margin-bottom: 15px;
+    break-inside: avoid;
+}
+
+.resume-item h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #27343a;
+}
+
+.resume-item .sub {
+    font-size: 11px;
+    color: #159b85;
+    margin-bottom: 5px;
+}
+
+.resume-item .description {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #59666c;
+    white-space: pre-wrap;
+}
+
+#previewSkills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    background: #edf5f3;
+    color: #176b67;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+#previewCertifications {
+    padding-left: 18px;
+}
+
+#previewCertifications li {
+    font-size: 11px;
+    margin-bottom: 7px;
+    color: #56636a;
+}
+
+.empty {
+    font-size: 11px;
+    color: #a1aaae;
+    font-style: italic;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        padding: 25px 4%;
+    }
+
+    .heading h1 {
+        font-size: 23px;
+    }
+
+    .form-container,
+    .preview-container {
+        padding: 16px;
+    }
+
+    .resume {
+        padding: 28px 20px;
+        min-height: 700px;
+    }
+
+    .resume-header h1 {
+        font-size: 23px;
+    }
+}
+
+/* PDF EXPORT */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white;
+    }
+
+    .resume {
+        box-shadow: none;
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
+}
